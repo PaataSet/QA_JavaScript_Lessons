@@ -1,0 +1,24 @@
+{
+  "name": "qa_javascript_lessons",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/PaataSet/QA_JavaScript_Lessons#readme",
+  "bugs": {
+    "url": "https://github.com/PaataSet/QA_JavaScript_Lessons/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PaataSet/QA_JavaScript_Lessons.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "QA_JavaScript.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "devDependencies": {
+    "cypress": "^16.5.1"
+  }
+}
